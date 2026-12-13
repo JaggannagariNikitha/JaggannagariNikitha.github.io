@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nikitha Jaggannagari — Embedded Systems and IoT portfolio.">
+<title>Nikitha Jaggannagari | Embedded Systems & IoT</title>
+<style>
+:root{--bg:#f7f8fa;--surface:#fff;--ink:#18212b;--muted:#647181;--line:#e4e8ed;--accent:#176b63;--accent-soft:#e7f2f0;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(247,248,250,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:750;letter-spacing:-.04em}.brand span{color:var(--accent)}nav{display:flex;gap:24px;align-items:center}nav a{font-size:13px;color:var(--muted)}nav a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:7px 11px}
+.hero{padding:100px 0 82px;display:grid;grid-template-columns:1.45fr .75fr;gap:60px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:750}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.04;letter-spacing:-.065em;margin:18px 0 22px;max-width:720px}
+.lead{font-size:18px;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:11px 17px;border-radius:8px;border:1px solid var(--ink);font-size:14px;font-weight:650}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translateY(-1px)}
+.profile-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 14px 40px rgba(20,35,50,.04)}
+.profile-mark{width:64px;height:64px;border-radius:18px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:23px;font-weight:800;margin-bottom:20px}
+.profile-card strong{display:block;font-size:19px}.profile-card p{color:var(--muted);font-size:14px;margin:5px 0 0}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}.meta small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.meta b{font-size:14px}
+section{padding:74px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.05em;line-height:1.15;margin:8px 0}.section-note{color:var(--muted);max-width:420px;font-size:14px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px}.about-grid p{color:var(--muted);margin-top:0}.stat{padding:20px 0;border-bottom:1px solid var(--line)}.stat b{font-size:25px;letter-spacing:-.04em;display:block}.stat span{font-size:13px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:19px}.skill h3{font-size:15px;margin:0 0 10px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{background:#f0f2f4;color:#465362;padding:5px 9px;border-radius:6px;font-size:12px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;min-height:260px}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:center}.number{font-size:12px;color:var(--accent);font-weight:800;letter-spacing:.12em}.project h3{font-size:20px;letter-spacing:-.03em;line-height:1.25;margin:18px 0 10px}.project p{font-size:14px;color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto}
+.timeline{border-left:1px solid var(--line);padding-left:24px;margin-left:8px}.timeline-item{position:relative;padding:0 0 28px}.timeline-item:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--accent);left:-29px;top:8px}.timeline-item h3{margin:0;font-size:17px}.timeline-item p{margin:5px 0;color:var(--muted);font-size:14px}
+.contact{background:#17232c;color:white;border-radius:18px;padding:38px;display:flex;justify-content:space-between;gap:30px;align-items:center}.contact p{overflow-wrap:anywhere;color:#c2ccd3;margin:8px 0 0}.contact .btn{border-color:#d5e1e5;color:white;white-space:nowrap}
+footer{padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:68px 0 55px;gap:28px}.about-grid{grid-template-columns:1fr;gap:20px}.skills{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}.section-head{display:block}.section-note{margin-top:10px}nav{display:none;position:absolute;top:71px;left:0;right:0;background:var(--bg);padding:18px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.contact{display:block;padding:28px}.contact .btn{margin-top:22px}footer{display:block}footer span{display:block;margin-top:6px}}
+@media(max-width:440px){.skills{grid-template-columns:1fr}.wrap{width:min(100% - 28px,var(--max))}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav"><a class="brand" href="#home">N<span>.</span>J</a><nav>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav><button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('nav').classList.toggle('open')">Menu</button></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><div class="eyebrow">ECE Graduate · Embedded Systems · IoT</div>
+<h1>Building practical ideas with electronics and code.</h1>
+<p class="lead">I'm Nikitha Jaggannagari, an Electronics and Communication Engineering graduate interested in embedded systems, microcontrollers, and connected devices. I enjoy learning how hardware and software work together to solve real-world problems.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<aside class="profile-card"><div class="profile-mark">NJ</div><strong>Nikitha Jaggannagari</strong><p>Embedded Systems & IoT Enthusiast</p><div class="meta"><div><small>Education</small><b>B.Tech, ECE</b></div><div><small>CGPA</small><b>8.18 / 10</b></div><div><small>College</small><b>Pallavi Engineering College</b></div><div><small>Graduation</small><b>2026</b></div></div></aside>
+</div>
+<section id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A little about me</div><h2>Curious about how things work.</h2></div><p class="section-note">An electronics graduate building a strong foundation in firmware, interfaces, and hardware debugging.</p></div>
+<div class="about-grid"><div><p>I have a background in Electronics and Communication Engineering and a growing interest in developing reliable embedded solutions. My learning focuses on C programming, microcontroller peripherals, communication protocols, and practical circuit-level implementation.</p><p>I like understanding concepts by applying them: configuring registers, connecting sensors, testing communication, and debugging the behaviour of a complete system. I am looking for opportunities to learn and contribute in embedded engineering and IoT.</p></div>
+<div><div class="stat"><b>8.18</b><span>Academic CGPA</span></div><div class="stat"><b>ECE</b><span>Engineering background</span></div><div class="stat"><b>Embedded + IoT</b><span>Career interests</span></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Technical toolkit</div><h2>Skills I'm developing.</h2></div><p class="section-note">A practical foundation across programming, microcontrollers, communication, and development tools.</p></div>
+<div class="skills">
+<div class="skill"><h3>Programming</h3><div class="tags"><span class="tag">C</span><span class="tag">Embedded C basics</span></div></div>
+<div class="skill"><h3>Microcontrollers</h3><div class="tags"><span class="tag">Arduino UNO</span><span class="tag">ESP32</span><span class="tag">NodeMCU</span><span class="tag">STM32</span></div></div>
+<div class="skill"><h3>Communication</h3><div class="tags"><span class="tag">UART</span><span class="tag">SPI</span><span class="tag">I²C</span></div></div>
+<div class="skill"><h3>Embedded concepts</h3><div class="tags"><span class="tag">GPIO</span><span class="tag">Registers</span><span class="tag">Interrupts</span><span class="tag">ADC</span><span class="tag">PWM</span></div></div>
+<div class="skill"><h3>Tools & platforms</h3><div class="tags"><span class="tag">Arduino IDE</span><span class="tag">Keil</span><span class="tag">Proteus</span><span class="tag">VS Code</span><span class="tag">Ubuntu</span><span class="tag">Linux</span></div></div>
+<div class="skill"><h3>Areas of interest</h3><div class="tags"><span class="tag">Embedded Systems</span><span class="tag">Embedded Software</span><span class="tag">Firmware Development</span><span class="tag">Embedded Linux</span><span class="tag">IoT Development</span><span class="tag">Device Drivers</span><span class="tag">Hardware–Software Integration</span><span class="tag">Board Bring-Up</span><span class="tag">Hardware Testing & Debugging</span></div></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Projects & hands-on learning.</h2></div><p class="section-note">Projects that helped me connect concepts with real hardware.</p></div>
+<div class="projects">
+<article class="project"><div class="project-top"><span class="number">PROJECT 01</span><span class="tag">Arduino · Li-Fi</span></div><h3>Li-Fi Data Transfer System</h3><p>Built a text-transfer prototype using Arduino UNO. The transmitter converts text into binary and controls an LED; a photovoltaic receiver detects the light signal and passes it to the receiving controller for decoding and display on an I²C LCD.</p><div class="tags"><span class="tag">Arduino UNO</span><span class="tag">Serial communication</span><span class="tag">Photovoltaic sensor</span><span class="tag">I²C LCD</span></div></article>
+<article class="project"><div class="project-top"><span class="number">PROJECT 02</span><span class="tag">NodeMCU · Assistive tech</span></div><h3>Voice-Based Digital Compass for Visually Impaired People</h3><p>Developed an assistive navigation concept using NodeMCU and ultrasonic sensors, designed to help visually impaired users identify direction and nearby obstacles through voice-based guidance.</p><div class="tags"><span class="tag">NodeMCU</span><span class="tag">Ultrasonic sensors</span><span class="tag">Assistive technology</span></div></article>
+<article class="project"><div class="project-top"><span class="number">PROJECT 03</span><span class="tag">Arduino · Hands-on practice</span></div><h3>60 Arduino Projects Completed During Internship</h3><p>Completed 60 hands-on Arduino projects during my internship at Ignite Embedded System, gaining practical experience in Arduino programming, component interfacing, circuit connections, and testing hardware-based applications.</p><div class="tags"><span class="tag">Arduino UNO</span><span class="tag">Arduino programming</span><span class="tag">Component interfacing</span><span class="tag">Hardware testing</span></div></article>
+<article class="project"><div class="project-top"><span class="number">PROJECT 04</span><span class="tag">ESP32 · IoT</span></div><h3>ESP32 & IoT Practice</h3><p>Hands-on practice with ESP32 GPIO, sensor interfacing, Wi-Fi capabilities, and embedded programming concepts.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">GPIO</span><span class="tag">Wi-Fi</span><span class="tag">IoT fundamentals</span></div></article>
+</div></div></section>
+<section id="experience"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Learning & growth</div><h2>Practical experience.</h2></div></div>
+<div class="timeline"><div class="timeline-item"><h3>Internship · Ignite Embedded System</h3><p>Completed 60 hands-on Arduino projects, gaining practical experience in Arduino programming, component interfacing, circuit connections, and testing hardware-based applications.</p></div><div class="timeline-item"><h3>Embedded Systems / Microcontroller Practice</h3><p>Working with microcontroller registers, GPIO configuration, UART/SPI/I²C communication, sensor interfacing, and debugging using development tools.</p></div><div class="timeline-item"><h3>Academic project experience</h3><p>Applied electronics and embedded concepts through sensor-based and communication-focused projects, from circuit connections to system-level testing.</p></div></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow" style="color:#9ed3c9">Let's connect</div><h2>Interested in building something useful?</h2><p>I'm open to entry-level opportunities and learning experiences in embedded systems, firmware, and IoT.</p><p>Email: nikithareddyjaggannagari123@gmail.com<br>Mobile: +91 99633 13628</p></div><a class="btn" href="mailto:nikithareddyjaggannagari123@gmail.com">Email me</a></div></div></section>
+</main>
+<footer class="wrap"><div>© 2026 Nikitha Jaggannagari</div><span>Designed with a focus on clarity and simplicity.</span></footer>
+</body></html>
